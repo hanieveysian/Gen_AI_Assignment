@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair1-algorithm-trust",
+  "domain": "management / behavioral decision-making",
+  "paper_a": {
+    "title": "Algorithm Aversion: People Erroneously Avoid Algorithms After Seeing Them Err",
+    "authors": "Berkeley J. Dietvorst, Joseph P. Simmons, Cade Massey",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1037/xge0000033"
+  },
+  "paper_b": {
+    "title": "Algorithm Appreciation: People Prefer Algorithmic to Human Judgment",
+    "authors": "Jennifer M. Logg, Julia A. Minson, Don A. Moore",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.1016/j.obhdp.2018.12.005"
+  },
+  "conflicting_claim": "Whether people rely on algorithmic judgment less or more than on human judgment.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Studies 1-4, Figure 3: participants who saw the statistical model's forecasts were less likely to choose it over a human forecaster, even though Table 3 shows the model outperformed the humans in every study.",
+  "evidence_b": "Experiments 1A-1C (Section 2, Fig. 1): advice labelled as coming from an algorithm received a higher Weight on Advice than advice from a person. Experiment 3 (Section 4.2, Fig. 2), using Dietvorst et al.'s materials: 88% chose the algorithm over another participant and 66% over their own estimate. Section 4.3 notes that Dietvorst et al.'s control groups, before seeing any errors, also preferred the algorithm.",
+  "explanation": "Paper A concludes that people avoid algorithms, Paper B that they prefer them. The gap comes from the experimental setup: Paper A shows participants the algorithm's past errors before they choose, while Paper B gives no performance feedback. Paper B itself notes that Paper A's no-feedback control groups also preferred the algorithm."
+}

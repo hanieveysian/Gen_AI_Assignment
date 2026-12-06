@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair3-genai-effect-size",
+  "domain": "management / economics of AI at work",
+  "paper_a": {
+    "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality",
+    "authors": "Fabrizio Dell'Acqua, Edward McFowland III, Ethan Mollick, Hila Lifshitz-Assaf, Katherine C. Kellogg, Saran Rajendran, Lisa Krayer, François Candelon, Karim R. Lakhani",
+    "year": 2023,
+    "doi_or_url": "https://doi.org/10.2139/ssrn.4573321"
+  },
+  "paper_b": {
+    "title": "Large Language Models, Small Labor Market Effects",
+    "authors": "Anders Humlum, Emilie Vestergaard",
+    "year": 2025,
+    "doi_or_url": "https://bfi.uchicago.edu/wp-content/uploads/2025/04/BFI_WP_2025-56-3.pdf"
+  },
+  "conflicting_claim": "How large the productivity gains from generative AI are for knowledge workers.",
+  "conflict_type": "effect_size_disagreement",
+  "evidence_a": "Results section, Table 1 and Table 2: on 18 consulting tasks inside the frontier, GPT-4 users completed 12.2% more tasks, 25.1% faster, with over 40% higher quality. Table 4: on the task outside the frontier, correctness fell by 19 percentage points.",
+  "evidence_b": "Table 2: average time savings of 2.8% of users' work hours across 11 occupations. Figures 7 and 9(a): difference-in-differences estimates of earnings and hours are precise zeros, ruling out effects larger than 1%.",
+  "explanation": "Both papers find AI saves time, but the sizes differ greatly. Paper A measures selected tasks in a controlled experiment, while Paper B measures everyday use across whole occupations, where tools are used only some days and gains barely reach pay or hours."
+}
