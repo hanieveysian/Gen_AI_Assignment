@@ -4,7 +4,7 @@ Engineering with Generative AI, Winter Semester 2026/27.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hanieveysian/Gen_AI_Assignment/blob/main/Assignment1_Prompting.ipynb)
 
-`Assignment1_Prompting.ipynb` gives an LLM the abstracts of two papers, asks it to identify the scientific conflict between them, and saves its answer as JSON (`conflicting_claim`, `conflict_type`, `explanation`). It compares three prompting strategies (zero-shot, few-shot, Chain-of-Thought) on three paper pairs with the same model and settings, following the approach of Exercise 4.
+`Assignment1_Prompting.ipynb` gives an LLM the abstracts of two papers, asks it to identify the scientific conflict between them, and saves its answer as JSON (`conflicting_claim`, `conflict_type`, `explanation`). It compares three prompting strategies (zero-shot, few-shot, Chain-of-Thought) on three paper pairs with the same model and settings, so that differences in the results come from the prompts.
 
 - **Model:** OpenAI's open-weight `gpt-oss-120b` on the Groq API (free tier), with `gpt-oss-20b` as fallback; temperature 0.
 - **Input:** the two abstracts of each pair (`inputs/`), labelled Paper A and Paper B.
