@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair2-genai-who-benefits",
+  "domain": "management / economics of AI at work",
+  "paper_a": {
+    "title": "Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence",
+    "authors": "Shakked Noy, Whitney Zhang",
+    "year": 2023,
+    "doi_or_url": "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf"
+  },
+  "paper_b": {
+    "title": "The Uneven Impact of Generative AI on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya",
+    "authors": "Nicholas G. Otis, Rowan Clarke, Solène Delecourt, David Holtz, Rembrand Koning",
+    "year": 2024,
+    "doi_or_url": "https://doi.org/10.1287/mnsc.2024.06909"
+  },
+  "conflicting_claim": "Whether generative AI narrows or widens the performance gap between weaker and stronger workers.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 2.3, Figure 2(a): the correlation between first- and second-task grades falls from 0.49 in the control group to 0.25 with ChatGPT, because workers who scored lower on the first task benefit more. Section 2.2, Figure 1: time taken falls by 37% and grades rise by 0.45 SD on average.",
+  "evidence_b": "Results, 'Treatment Effect Heterogeneity', Table 1 and Figure 3: no significant average effect, but the effect for below-median performers is over 0.20 SD lower than for above-median performers; low performers did nearly 10% worse while high performers may have gained over 15%.",
+  "explanation": "Paper A finds ChatGPT helps weaker workers most and narrows inequality, while Paper B finds AI advice helps strong entrepreneurs and hurts weak ones. The settings differ: Paper A uses short, well-defined writing tasks done online by US professionals, whereas Paper B studies open-ended real business decisions by Kenyan entrepreneurs, who must judge which advice to follow. Paper B describes its result as a reversal of the pattern in well-defined-task studies such as Paper A."
+}
