@@ -24,6 +24,7 @@ Full bibliographic details, evidence locations and reference explanations are in
 
 ```
 Assignment1_Prompting.ipynb    the code (prompts, model calls, evaluation)
+report/                        the 2-page report (PDF and Word)
 requirements.txt               Python packages
 inputs/                        pairN_paper_a.txt / pairN_paper_b.txt: abstracts given to the model
 Pair 1 .../Gold_Label_1.JSON   gold labels, one folder per pair
@@ -54,4 +55,12 @@ Set the key as an environment variable (`$env:GROQ_API_KEY = "your-key"` in Powe
 
 ## Evaluation
 
-`outputs/results_table.csv` compares each answer with the gold label. The conflict type is checked automatically (`type_correct`), together with whether the answer had the required JSON format (`format_ok`). The two columns marked `(fill in)` are scored by hand: whether the conflicting claim is correct, and the explanation score from 1 (wrong) to 5 (as good as the gold explanation).
+`outputs/results_table.csv` compares each answer with the gold label. The conflict type is checked automatically (`type_correct`), together with whether the answer had the required JSON format (`format_ok`). The columns `claim_correct` and `explanation_score_1_to_5` were scored by hand: whether the conflicting claim is correct, and the explanation from 1 (wrong) to 5 (as good as the gold explanation).
+
+| Strategy | Valid JSON | Type correct | Claim correct | Mean explanation score |
+|---|---|---|---|---|
+| Zero-shot | 3/3 | 0/3 | 3/3 | 3.0 |
+| Few-shot | 3/3 | 0/3 | 1.5/3 | 2.0 |
+| Chain-of-Thought | 3/3 | 0/3 | 3/3 | 3.3 |
+
+Results are from one run with `openai/gpt-oss-120b` on the Groq API at temperature 0.

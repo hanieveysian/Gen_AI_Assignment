@@ -1,0 +1,10 @@
+{
+  "comparison": {
+    "paper_a": "college-educated professionals performing incentivized writing tasks online, randomized exposure to ChatGPT, measured time taken and output quality, found overall productivity increase and larger gains for low-ability workers",
+    "paper_b": "Kenyan small‑business entrepreneurs in a field experiment, randomized access to a GPT‑4 business assistant, measured firm revenues and profits, found no average effect and a negative impact for low‑performing entrepreneurs versus positive for high performers",
+    "key_difference": "different populations and task domains (professional writing vs real‑world business decision making) leading to opposite patterns for low‑ability/low‑performing participants"
+  },
+  "conflicting_claim": "AI assistance improves productivity for low‑ability workers versus harms low‑performing entrepreneurs.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that ChatGPT substantially raises productivity and benefits low‑ability workers the most, while Paper B finds that the AI assistant reduces performance for low‑performing entrepreneurs and only helps high performers. Although the studies differ in setting and population, both address whether generative AI aids lower‑skill participants, and they reach opposite conclusions."
+}

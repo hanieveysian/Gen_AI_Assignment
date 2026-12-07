@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "People are less likely to rely on algorithmic forecasts than on human forecasts (algorithm aversion) versus people are more likely to follow algorithmic advice than human advice (algorithm appreciation).",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that participants avoid algorithms, especially after seeing them make mistakes, even when the algorithm outperforms a human. Paper B, in contrast, finds that lay participants preferentially follow algorithmic advice across multiple tasks, showing algorithm appreciation. The two bodies of work thus present opposing conclusions about whether people trust or reject algorithmic predictions."
+}

@@ -1,0 +1,10 @@
+{
+  "comparison": {
+    "paper_a": "general participants, lab decision task after observing algorithm vs human forecasts, choice of whose prediction to trust, finding: participants show algorithm aversion, preferring human even when algorithm outperforms",
+    "paper_b": "lay participants (and some experts), numeric estimation/advice task with algorithmic vs human advice, measure of advice adherence, finding: participants show algorithm appreciation, following algorithmic advice more than human advice",
+    "key_difference": "different experimental paradigms: Paper A measures choice of whose forecast to use after observing performance, while Paper B measures willingness to follow advice in estimation tasks, leading to opposite observed attitudes"
+  },
+  "conflicting_claim": "People either avoid (algorithm aversion) or prefer (algorithm appreciation) algorithmic forecasts compared to human forecasts.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Both studies address reliance on algorithmic versus human predictions, but Paper A reports that participants choose humans over superior algorithms, whereas Paper B reports that participants follow algorithmic advice more than human advice. The opposing conclusions are not fully explained by methodological differences, indicating a direct contradiction in the reported direction of the effect."
+}

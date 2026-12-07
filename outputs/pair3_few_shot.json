@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "AI augmentation (e.g., GPT‑4) substantially boosts worker productivity and output quality.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that consultants using GPT‑4 complete more tasks, work faster, and produce higher‑quality results, showing sizable productivity gains. In contrast, Paper B, using large‑scale adoption surveys and quasi‑experimental methods, finds essentially zero impact of AI chatbots on earnings, hours worked, and only modest time savings, indicating no meaningful productivity effect. The two studies therefore reach opposing conclusions about the magnitude of AI’s productivity impact."
+}

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "AI augmentation leads to substantial productivity and quality gains in knowledge work versus having negligible impact on earnings, hours worked, and overall labor market outcomes.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that consultants using GPT-4 complete significantly more tasks faster and produce much higher quality work, indicating strong performance improvements. In contrast, Paper B finds that AI chatbots produce essentially zero effects on earnings, hours, and only minimal productivity gains in a large labor market sample. The two studies thus present opposing conclusions about the magnitude of AI's impact on work performance."
+}

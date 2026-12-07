@@ -1,0 +1,10 @@
+{
+  "comparison": {
+    "paper_a": "consultants at a global consulting firm, realistic consulting tasks, randomized experiment with GPT-4 access vs control, found 12.2% more tasks completed, 25.1% faster, >40% higher quality",
+    "paper_b": "25,000 workers across 11 occupations in Denmark, survey + employer-employee data, difference‑in‑differences using firm AI‑chatbot adoption, found essentially zero effect on earnings or hours and only ~3% time savings",
+    "key_difference": "different populations and measurement approaches: a controlled lab‑style experiment with a narrow, knowledge‑intensive task versus observational, economy‑wide analysis of aggregate labor outcomes"
+  },
+  "conflicting_claim": "AI augmentation leads to large productivity gains for knowledge‑intensive consulting work versus negligible labor‑market effects overall.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A reports substantial gains in task completion speed, quantity, and quality in a randomized setting with consultants using GPT‑4, while Paper B reports near‑zero effects on earnings and hours in a broad, observational study of many occupations. The disagreement stems from differences in sample (consultants vs general workforce), task specificity, and experimental versus quasi‑experimental methods rather than a direct contradiction of the same metric."
+}
