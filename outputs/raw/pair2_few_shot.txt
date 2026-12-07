@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Generative AI assistance (ChatGPT/GPT‑4) improves overall work productivity and performance.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that exposure to ChatGPT substantially raises average productivity and quality across a sample of professionals. In contrast, Paper B finds no average treatment effect on firm revenues or profits and even a negative impact for low‑performing entrepreneurs, indicating that AI assistance does not uniformly improve performance. The two studies therefore present opposing findings about the overall effect of generative AI on productivity."
+}

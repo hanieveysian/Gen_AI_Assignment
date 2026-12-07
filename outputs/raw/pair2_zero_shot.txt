@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Generative AI assistance (ChatGPT/GPT‑4) improves overall productivity and benefits low‑ability workers, whereas it yields no average benefit and harms low‑performing entrepreneurs while helping high performers.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that exposure to ChatGPT raises average productivity and narrows performance gaps, with larger gains for lower‑ability participants. In contrast, Paper B finds no average effect on firm outcomes and a negative impact for low‑performing entrepreneurs, with benefits only for high performers. The two studies thus present opposing findings on whether AI assistance helps lower‑skill individuals."
+}

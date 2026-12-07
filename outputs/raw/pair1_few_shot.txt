@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "People’s willingness to rely on algorithmic forecasts versus human forecasts.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that participants avoid algorithms, showing algorithm aversion even when algorithms outperform humans. Paper B finds the opposite pattern, showing that lay participants prefer algorithmic advice (algorithm appreciation) across several tasks. The two sets of experiments thus reach opposing conclusions about whether people trust or reject algorithmic forecasters."
+}
