@@ -24,6 +24,7 @@ Full bibliographic details, evidence locations and reference explanations are in
 
 ```
 Assignment1_Prompting.ipynb    the code (prompts, model calls, evaluation)
+report/                        the 2-page report (PDF and Word)
 requirements.txt               Python packages
 inputs/                        pairN_paper_a.txt / pairN_paper_b.txt: abstracts given to the model
 Pair 1 .../Gold_Label_1.JSON   gold labels, one folder per pair
